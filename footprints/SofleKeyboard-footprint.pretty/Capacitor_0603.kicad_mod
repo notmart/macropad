@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "73c961f8-6b7c-4354-af9f-ab679c9176d0")
+		(uuid "2e1fd4c2-fe37-4adb-9063-bac503e7f856")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "3b037d61-1c39-4f0e-aaf7-a297de3ac921")
+		(uuid "9accae85-8cdf-4249-825e-9dde5b9bdddd")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7c2d180c-8cef-41db-9891-d9da79036abd")
+		(uuid "55cc27da-3957-417f-a356-95b147298347")
 		(effects
 			(font
 				(size 1 1)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3b2d4358-f00c-4ceb-9dc8-46095a070da1")
+		(uuid "f8c19a8c-8a7b-44be-a09a-a2c04fcd4460")
 		(effects
 			(font
 				(size 1 1)
@@ -64,7 +64,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a0713970-ee3e-477b-bb88-1d90571eb6c0")
+		(uuid "e8ae41ee-40ef-4249-9f34-2cbb29cb42ed")
 	)
 	(fp_line
 		(start -0.146267 0.53)
@@ -74,7 +74,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "d7b64076-3db6-4f9e-bcf8-01fd513f3c42")
+		(uuid "7f224480-8a06-4a3d-8907-29ff46492834")
 	)
 	(fp_line
 		(start 0.146267 -0.49)
@@ -84,7 +84,7 @@
 			(type solid)
 		)
 		(layer "B.SilkS")
-		(uuid "d28dbc8e-3d15-403a-a99b-fd2c16a3fcc8")
+		(uuid "56cfc2aa-4b7d-40f1-a65c-a970fafc7ca2")
 	)
 	(fp_line
 		(start 0.146267 0.53)
@@ -94,7 +94,7 @@
 			(type solid)
 		)
 		(layer "B.SilkS")
-		(uuid "1664bb49-875d-467a-a10f-704b49288c45")
+		(uuid "73085616-cf4f-400b-ac5d-f1604748516f")
 	)
 	(fp_rect
 		(start -1.65 -0.71)
@@ -105,7 +105,7 @@
 		)
 		(fill no)
 		(layer "B.CrtYd")
-		(uuid "47e360ec-ef66-4492-ab4b-9404ca1d696c")
+		(uuid "83a475f2-f62d-44dc-b9c4-7d0423166420")
 	)
 	(fp_rect
 		(start -1.65 -0.71)
@@ -116,7 +116,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "c4583837-d422-430b-982e-09635f552c2b")
+		(uuid "ce0d6e94-387a-4e8a-ade7-2eca2181008d")
 	)
 	(fp_rect
 		(start -0.8 -0.38)
@@ -127,7 +127,7 @@
 		)
 		(fill no)
 		(layer "B.Fab")
-		(uuid "57608f5b-4747-4515-99d6-a51a633616fa")
+		(uuid "40a16d0d-2df1-4176-bb1e-8599a90f094b")
 	)
 	(fp_rect
 		(start -0.8 -0.38)
@@ -138,25 +138,26 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "c9b351d2-3482-471a-88f9-d1d9be6d057f")
+		(uuid "0229cce9-429c-42f2-b4b9-9adfef1279a3")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0.25 -1.25 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "326beb7e-af54-44f6-ada2-da99cc2da248")
+		(uuid "38bcc4d3-6a1b-4ce9-b8fc-35e4ad552eba")
 		(effects
 			(font
 				(size 1 1)
 				(thickness 0.1)
 			)
+			(justify mirror)
 		)
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0.25 -1.25 0)
 		(unlocked yes)
 		(layer "B.SilkS")
-		(uuid "9a23b084-188a-41e7-ae4d-59640cf1b7a9")
+		(uuid "fd2055d7-24d4-4295-8b70-e550e6f61d17")
 		(effects
 			(font
 				(size 1 1)
@@ -167,7 +168,7 @@
 	(fp_text user "${REFERENCE}"
 		(at 0 0.02 0)
 		(layer "B.Fab")
-		(uuid "b2ab8f85-83d5-4713-b31f-064b9b3e6ace")
+		(uuid "a92544df-7fef-4102-8fc9-b4ae7e3d9765")
 		(effects
 			(font
 				(size 0.4 0.4)
@@ -179,7 +180,7 @@
 	(fp_text user "${REFERENCE}"
 		(at 0 0.02 0)
 		(layer "F.Fab")
-		(uuid "1960b5f2-48fc-47e4-a24c-bcc45b49d421")
+		(uuid "cf49fb0c-8c2f-4a98-a106-21031d12c1c0")
 		(effects
 			(font
 				(size 0.4 0.4)
@@ -191,7 +192,7 @@
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "25a1ed54-d6d4-4f04-9c85-5b880ff8eb93")
+		(uuid "df5053ff-230e-4ca3-b72b-4e47e0cbd050")
 		(effects
 			(font
 				(size 1 1)
@@ -202,20 +203,20 @@
 	(pad "1" thru_hole roundrect
 		(at -0.8625 0.02)
 		(size 1.075 0.95)
-		(drill 0.2)
+		(drill 0.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.25)
-		(uuid "f37e4f19-d122-41fb-9901-78eefac2ebec")
+		(uuid "90bc39f8-3a93-4ee7-a278-960a8b3a12ce")
 	)
 	(pad "2" thru_hole roundrect
 		(at 0.8625 0.02)
 		(size 1.075 0.95)
-		(drill 0.2)
+		(drill 0.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.25)
-		(uuid "90559dc2-3674-430e-ab1d-77f0cd2f5145")
+		(uuid "3245905e-1cfc-48d2-9845-feeedc1e4eb1")
 	)
 	(embedded_fonts no)
 )
