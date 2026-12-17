@@ -3426,7 +3426,7 @@
 	)
 	(rectangle
 		(start 16.51 203.2)
-		(end 58.42 220.98)
+		(end 67.31 220.98)
 		(stroke
 			(width 0)
 			(type default)
@@ -4685,6 +4685,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 212.09) (xy 52.07 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b4fb149-a4ac-4c47-b1a6-50261eca6f66")
+	)
+	(wire
+		(pts
 			(xy 173.99 185.42) (xy 201.93 185.42)
 		)
 		(stroke
@@ -4812,6 +4822,16 @@
 			(type default)
 		)
 		(uuid "3688753b-d2e8-4d93-be43-2ba7baff0c72")
+	)
+	(wire
+		(pts
+			(xy 63.5 212.09) (xy 59.69 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36c50465-0f7f-48bc-85f7-25ffbc4757bb")
 	)
 	(wire
 		(pts
@@ -6095,6 +6115,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 208.28) (xy 62.23 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caeb6eeb-b803-4af0-9476-6a1185618810")
+	)
+	(wire
+		(pts
 			(xy 130.81 128.27) (xy 130.81 144.78)
 		)
 		(stroke
@@ -7093,6 +7123,16 @@
 		)
 		(uuid "ee4a98b1-22d6-45f3-803c-82e9a6946f20")
 	)
+	(label "SLIDE"
+		(at 55.88 208.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f1a27806-a143-4584-9c48-eec6e58963c0")
+	)
 	(label "SCL"
 		(at 110.49 43.18 0)
 		(effects
@@ -7459,6 +7499,123 @@
 			(project "macropad"
 				(path "/e41a696c-18a7-40df-8db1-46c1911ed69e"
 					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_US")
+		(at 55.88 212.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05342643-36f2-467c-b115-0dd40509977a")
+		(property "Reference" "RV2"
+			(at 55.88 215.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_Potentiometer_US"
+			(at 55.88 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "zzz_Project:PTA6043-2010CIB103"
+			(at 55.88 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Potentiometer, US symbol"
+			(at 55.88 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey Part Number " "PTA6043-2010CIB103"
+			(at 55.88 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey PartNumber" ""
+			(at 55.88 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 55.88 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b6e30f65-d7fe-419d-b1e4-2f8f49523296")
+		)
+		(pin "3"
+			(uuid "61608942-08db-4b6e-9930-9dbaf314073c")
+		)
+		(pin "1"
+			(uuid "6bcc252e-12cf-4628-a831-98509d27ef33")
+		)
+		(instances
+			(project "macropad"
+				(path "/e41a696c-18a7-40df-8db1-46c1911ed69e"
+					(reference "RV2")
 					(unit 1)
 				)
 			)
@@ -12066,6 +12223,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 63.5 212.09 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "46b5251b-2f4a-4a67-8c8b-ffe227d554cd")
+		(property "Reference" "#PWR037"
+			(at 63.5 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 63.5 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 63.5 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c49e9b4-f7dc-453e-ad47-b42fe113efa9")
+		)
+		(instances
+			(project "macropad"
+				(path "/e41a696c-18a7-40df-8db1-46c1911ed69e"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 201.93 132.08 90)
 		(unit 1)
@@ -13920,6 +14156,84 @@
 			(project "macropad"
 				(path "/e41a696c-18a7-40df-8db1-46c1911ed69e"
 					(reference "SW19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 46.99 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59af7fc8-8fda-4e46-bdf1-7411112a345a")
+		(property "Reference" "#PWR036"
+			(at 46.99 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 46.99 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 46.99 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 46.99 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55f119c8-e959-4609-9763-9483db3ad5dc")
+		)
+		(instances
+			(project "macropad"
+				(path "/e41a696c-18a7-40df-8db1-46c1911ed69e"
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
